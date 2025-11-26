@@ -1,0 +1,16 @@
+{
+    "timestamp": "2025-11-26T12:12:14.413688",
+    "project_folder": "/Users/aashiny21/Library/Mobile Documents/com~apple~CloudDocs/informatika/Aashinya_26_11_2025",
+    "project_folder_hash": "52c7d45c4da4633fdaab1ad259688e9c36d4b95ee73016b099aa2042ba02b64a",
+    "python_executable": "/Users/aashiny21/Library/Mobile Documents/com~apple~CloudDocs/informatika/Aashinya_26_11_2025/venv/bin/python3",
+    "python_version": "3.14.0 (v3.14.0:ebf955df7a8, Oct  7 2025, 08:20:14) [Clang 16.0.0 (clang-1600.0.26.6)]",
+    "public_ip": "Unknown",
+    "local_ip": "172.16.2.108",
+    "unique_token": "0c665604c7ba7b1177cad7d1fdfd9b7b9c52d85067ff5434ee5bb91c28869570",
+    "system_info": {
+        "os": "Darwin",
+        "os_version": "Darwin Kernel Version 25.1.0: Mon Oct 20 19:32:56 PDT 2025; root:xnu-12377.41.6~2/RELEASE_ARM64_T8132",
+        "machine": "arm64",
+        "processor": "arm"
+    }
+}
